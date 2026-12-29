@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Fuel prices pump",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_fuel_prices_pump",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_FUEL_PRICES_PUMP.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
